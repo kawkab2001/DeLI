@@ -1,0 +1,13 @@
+\begin{table}
+\caption{Stage-1 search spaces and selected values.}
+\label{tab:s1hp}
+\begin{tabular}{lrrrrrrrrrrrl}
+\toprule
+model & val\_macroF1 & max\_depth & max\_features & min\_samples\_leaf & n\_estimators & colsample\_bytree & learning\_rate & min\_child\_weight & subsample & min\_child\_samples & num\_leaves & search\_space \\
+\midrule
+Random Forest & 0.627000 & 6.000000 & 0.200000 & 4.000000 & 759 & NaN & NaN & NaN & NaN & NaN & NaN & n\_estimators: rv\_discrete\_frozen; max\_depth: [6, 10, 20, None]; min\_samples\_leaf: rv\_discrete\_frozen; max\_features: ['sqrt', 0.2, 0.5] \\
+XGBoost & 0.642400 & 4.000000 & NaN & NaN & 717 & 0.574800 & 0.021300 & 5.000000 & 0.780000 & NaN & NaN & n\_estimators: rv\_discrete\_frozen; max\_depth: rv\_discrete\_frozen; learning\_rate: rv\_continuous\_frozen; subsample: rv\_continuous\_frozen; colsample\_bytree: rv\_continuous\_frozen; min\_child\_weight: rv\_discrete\_frozen \\
+LightGBM & 0.629700 & NaN & NaN & NaN & 247 & 0.899600 & 0.048000 & NaN & 0.888300 & 24.000000 & 29.000000 & n\_estimators: rv\_discrete\_frozen; num\_leaves: rv\_discrete\_frozen; learning\_rate: rv\_continuous\_frozen; subsample: rv\_continuous\_frozen; colsample\_bytree: rv\_continuous\_frozen; min\_child\_samples: rv\_discrete\_frozen \\
+\bottomrule
+\end{tabular}
+\end{table}

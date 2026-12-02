@@ -1,0 +1,18 @@
+\begin{table}
+\caption{Stage-1 F1 by corruption strategy.}
+\label{tab:s1strat}
+\begin{tabular}{lrrrrrr}
+\toprule
+model & test\_mixed & test\_random & test\_pos & test\_span & test\_erp\_term & test\_paperstyle \\
+\midrule
+FT deberta-v3-base & 0.818000 & 0.848000 & 0.815000 & 0.853000 & 0.642000 & 0.843000 \\
+Frozen BERT + LightGBM & 0.672000 & 0.665000 & 0.659000 & 0.710000 & 0.368000 & 0.683000 \\
+Frozen BERT + Random Forest & 0.634000 & 0.614000 & 0.612000 & 0.663000 & 0.340000 & 0.707000 \\
+Frozen BERT + XGBoost & 0.670000 & 0.653000 & 0.634000 & 0.706000 & 0.347000 & 0.710000 \\
+GPT-2 surprisal + LR & 0.563000 & 0.640000 & 0.575000 & 0.617000 & 0.292000 & 0.709000 \\
+Length-only LR & 0.581000 & 0.553000 & 0.538000 & 0.579000 & 0.235000 & 0.556000 \\
+Majority & 0.673000 & 0.658000 & 0.652000 & 0.665000 & 0.358000 & 0.499000 \\
+TF-IDF + LR & 0.607000 & 0.579000 & 0.553000 & 0.605000 & 0.334000 & 0.573000 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,17 @@
+\begin{table}
+\caption{End-to-end ablation on the mixed test set (Stage-1 threshold 0.99, chosen on validation).}
+\label{tab:ablation}
+\begin{tabular}{lrrrrrrr}
+\toprule
+config & overall correct & restored\_exact (incomplete) & damage\_rate (complete) & METEOR (incomplete only) & METEOR & chrF & BERTScore\_F1 \\
+\midrule
+Identity (no repair) & 0.490000 & 0.000000 & 0.000000 & 0.883000 & 0.940000 & 93.868000 & 0.907000 \\
+Full CLAP-ERP (1+2+3+spaCy) & 0.537000 & 0.124000 & 0.033000 & 0.897000 & 0.947000 & 94.237000 & 0.927000 \\
+Full, no spaCy (1+2+3) & 0.537000 & 0.124000 & 0.033000 & 0.897000 & 0.947000 & 94.237000 & 0.927000 \\
+No Stage 1 (2+3+spaCy) & 0.452000 & 0.185000 & 0.270000 & 0.901000 & 0.947000 & 93.735000 & 0.919000 \\
+Stage 3 only (LLM rewrite) & 0.199000 & 0.042000 & 0.638000 & 0.841000 & 0.894000 & 86.887000 & 0.843000 \\
+Oracle S1 (1*+2+3) & 0.598000 & 0.213000 & 0.000000 & 0.902000 & 0.950000 & 94.306000 & 0.930000 \\
+Oracle S1+S2 (1*+2*+3) & 0.664000 & 0.341000 & 0.000000 & 0.914000 & 0.956000 & 95.482000 & 0.948000 \\
+\bottomrule
+\end{tabular}
+\end{table}

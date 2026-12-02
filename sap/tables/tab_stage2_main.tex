@@ -1,0 +1,16 @@
+\begin{table}
+\caption{Stage 2 (oracle Stage 1) on the mixed test set.}
+\label{tab:s2}
+\begin{tabular}{llllllll}
+\toprule
+model & gap\_precision & gap\_recall & gap\_f1 & gap\_recall@±1 & sentence\_exact\_match & norm\_pos\_MAE & false\_gap\_rate\_on\_complete \\
+\midrule
+BiLSTM regressor (paper) & 0.116 ± 0.010 & 0.098 ± 0.008 & 0.107 ± 0.009 & 0.305 ± 0.003 & 0.088 ± 0.007 & 0.222 ± 0.001 & 1.000 ± 0.000 \\
+BiLSTM tagger & 0.408 ± 0.008 & 0.465 ± 0.008 & 0.434 ± 0.008 & 0.577 ± 0.007 & 0.260 ± 0.006 & 0.204 ± 0.005 & 0.513 ± 0.020 \\
+FT deberta-v3-base & 0.681 ± 0.002 & 0.750 ± 0.010 & 0.714 ± 0.005 & 0.820 ± 0.016 & 0.577 ± 0.003 & 0.092 ± 0.003 & 0.269 ± 0.014 \\
+MLM gap score (BERT, unsup.) & 0.230 ± 0.000 & 0.198 ± 0.000 & 0.213 ± 0.000 & 0.349 ± 0.000 & 0.165 ± 0.000 & 0.270 ± 0.000 & 0.077 ± 0.000 \\
+Random position & 0.100 ± 0.000 & 0.085 ± 0.000 & 0.092 ± 0.000 & 0.252 ± 0.000 & 0.072 ± 0.000 & 0.314 ± 0.000 & 1.000 ± 0.000 \\
+spaCy rules & 0.170 ± 0.000 & 0.151 ± 0.000 & 0.160 ± 0.000 & 0.313 ± 0.000 & 0.122 ± 0.000 & 0.278 ± 0.000 & 0.169 ± 0.000 \\
+\bottomrule
+\end{tabular}
+\end{table}

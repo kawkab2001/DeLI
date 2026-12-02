@@ -1,0 +1,17 @@
+\begin{table}
+\caption{Restored-exactly rate by corruption strategy.}
+\label{tab:e2estrat}
+\begin{tabular}{lrrrrr}
+\toprule
+config & test\_erp\_term & test\_mixed & test\_paperstyle & test\_pos & test\_span \\
+\midrule
+Full CLAP-ERP (1+2+3+spaCy) & 0.128000 & 0.210000 & 0.067000 & 0.322000 & 0.000000 \\
+Full, no spaCy (1+2+3) & 0.128000 & 0.205000 & 0.064000 & 0.319000 & 0.000000 \\
+Identity (no repair) & 0.000000 & 0.000000 & 0.000000 & 0.000000 & 0.000000 \\
+No Stage 1 (2+3+spaCy) & 0.169000 & 0.263000 & 0.071000 & 0.394000 & 0.000000 \\
+Oracle S1 (1*+2+3) & 0.200000 & 0.285000 & 0.071000 & 0.433000 & 0.000000 \\
+Oracle S1+S2 (1*+2*+3) & 0.318000 & 0.415000 & 0.141000 & 0.639000 & 0.000000 \\
+Stage 3 only (LLM rewrite) & 0.026000 & 0.126000 & 0.024000 & 0.148000 & 0.007000 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,16 @@
+\begin{table}
+\caption{Human evaluation (mean, 95% CI).}
+\label{tab:human}
+\begin{tabular}{lllll}
+\toprule
+index & fluency & grammaticality & meaning\_preservation & acceptable\_repair \\
+\midrule
+CONTROL\_corrupted & 2.61 [2.53, 2.69] & 2.60 [2.53, 2.67] & 2.63 [2.55, 2.71] & 0.13 [0.10, 0.16] \\
+CONTROL\_original & 4.53 [4.48, 4.58] & 4.48 [4.42, 4.54] & 4.51 [4.44, 4.57] & 0.93 [0.91, 0.95] \\
+Full CLAP-ERP (1+2+3+spaCy) & 3.25 [3.18, 3.32] & 3.32 [3.26, 3.38] & 3.32 [3.26, 3.39] & 0.39 [0.35, 0.43] \\
+Full, no spaCy (1+2+3) & 3.29 [3.22, 3.37] & 3.29 [3.21, 3.35] & 3.26 [3.20, 3.34] & 0.38 [0.33, 0.42] \\
+Oracle S1+S2 (1*+2*+3) & 3.60 [3.54, 3.67] & 3.63 [3.57, 3.70] & 3.62 [3.55, 3.69] & 0.57 [0.52, 0.62] \\
+Stage 3 only (LLM rewrite) & 3.27 [3.20, 3.33] & 3.32 [3.25, 3.38] & 3.28 [3.22, 3.35] & 0.36 [0.32, 0.40] \\
+\bottomrule
+\end{tabular}
+\end{table}

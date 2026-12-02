@@ -1,0 +1,22 @@
+\begin{table}
+\caption{Logistic regression of Stage-3 correctness.}
+\label{tab:logit}
+\begin{tabular}{lrr}
+\toprule
+index & odds ratio & p \\
+\midrule
+Intercept & 1.104600 & 0.480300 \\
+C(category, Treatment('Missing Preposition/Article'))[T.Missing Function Word] & 2.552200 & 0.000000 \\
+C(category, Treatment('Missing Preposition/Article'))[T.Missing Modifier] & 0.347600 & 0.000000 \\
+C(category, Treatment('Missing Preposition/Article'))[T.Missing Object/Noun] & 0.213000 & 0.000000 \\
+C(category, Treatment('Missing Preposition/Article'))[T.Missing Subject/Pronoun] & 1.480300 & 0.014300 \\
+C(category, Treatment('Missing Preposition/Article'))[T.Missing Verb/Action] & 0.487100 & 0.000000 \\
+C(category, Treatment('Missing Preposition/Article'))[T.Multiple Missing Words] & 0.139700 & 0.000000 \\
+C(category, Treatment('Missing Preposition/Article'))[T.Other] & 0.000000 & 0.997100 \\
+C(tier)[T.Other vendors] & 1.094400 & 0.231700 \\
+C(tier)[T.Sage] & 1.218600 & 0.001500 \\
+log\_len & 1.349600 & 0.000000 \\
+rel\_pos & 0.903900 & 0.277900 \\
+\bottomrule
+\end{tabular}
+\end{table}

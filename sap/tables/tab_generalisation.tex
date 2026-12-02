@@ -1,0 +1,19 @@
+\begin{table}
+\caption{Seen-product CV vs. unseen-product LOPO vs. cross-tier.}
+\label{tab:lopo}
+\begin{tabular}{rllrrr}
+\toprule
+stage & model & metric & CV & LOPO & Δ (LOPO − CV) \\
+\midrule
+1 & FT DeBERTa-v3 & F1 & 0.779000 & 0.726000 & -0.053000 \\
+1 & TF-IDF + LR & F1 & 0.576000 & 0.560000 & -0.016000 \\
+2 & BiLSTM tagger & exact-gap acc & 0.190000 & 0.174000 & -0.016000 \\
+2 & FT DeBERTa-v3 tagger & exact-gap acc & 0.428000 & 0.404000 & -0.024000 \\
+2 & spaCy rules & exact-gap acc & 0.127000 & 0.111000 & -0.016000 \\
+3 & Bigram LM & top-1 acc & 0.213000 & 0.207000 & -0.006000 \\
+3 & RoBERTa (DAPT) & top-1 acc & 0.363000 & 0.362000 & -0.001000 \\
+3 & RoBERTa (pre-trained) & top-1 acc & 0.310000 & 0.312000 & 0.002000 \\
+3 & T5-base (FT) & top-1 acc & 0.365000 & 0.349000 & -0.017000 \\
+\bottomrule
+\end{tabular}
+\end{table}

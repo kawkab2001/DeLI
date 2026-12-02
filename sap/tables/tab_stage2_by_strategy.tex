@@ -1,0 +1,16 @@
+\begin{table}
+\caption{Stage-2 gap-F1 by strategy.}
+\label{tab:s2strat}
+\begin{tabular}{lrrrrrr}
+\toprule
+model & test\_erp\_term & test\_mixed & test\_paperstyle & test\_pos & test\_random & test\_span \\
+\midrule
+BiLSTM regressor (paper) & 0.067000 & 0.107000 & 0.160000 & 0.130000 & 0.125000 & 0.115000 \\
+BiLSTM tagger & 0.362000 & 0.434000 & 0.485000 & 0.436000 & 0.447000 & 0.365000 \\
+FT deberta-v3-base & 0.573000 & 0.714000 & 0.678000 & 0.696000 & 0.689000 & 0.684000 \\
+MLM gap score (BERT, unsup.) & 0.082000 & 0.213000 & 0.218000 & 0.277000 & 0.267000 & 0.152000 \\
+Random position & 0.092000 & 0.092000 & 0.108000 & 0.086000 & 0.106000 & 0.099000 \\
+spaCy rules & 0.194000 & 0.160000 & 0.201000 & 0.177000 & 0.182000 & 0.141000 \\
+\bottomrule
+\end{tabular}
+\end{table}

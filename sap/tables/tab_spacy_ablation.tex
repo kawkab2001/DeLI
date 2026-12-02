@@ -1,0 +1,14 @@
+\begin{table}
+\caption{Effect of the spaCy verifier (theta = 0).}
+\label{tab:spacy}
+\begin{tabular}{lllllrr}
+\toprule
+model & Δ top1\_acc & Δ METEOR & Δ BERTScore\_F1 & Δ cola\_acceptable & McNemar p (top-1) & choice changed (\% gaps) \\
+\midrule
+Bigram LM & -0.003 & -0.000 & +nan & -0.001 & 0.625000 & 1.400000 \\
+ModernBERT (DAPT) & -0.006 & -0.000 & -0.001 & -0.001 & 0.006300 & 0.800000 \\
+ModernBERT (pre-trained) & -0.002 & +0.001 & -0.002 & +0.001 & 1.000000 & 1.500000 \\
+T5-base (FT) & -0.003 & +0.000 & -0.000 & +0.000 & 0.226600 & 1.400000 \\
+\bottomrule
+\end{tabular}
+\end{table}
