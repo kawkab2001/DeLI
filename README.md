@@ -1,4 +1,4 @@
-# DeLP
+# DeLI
 
 Notebook pipeline for detecting, localizing and imputing incomplete text, run on two corpora:
 
